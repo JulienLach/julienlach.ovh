@@ -1,15 +1,7 @@
-import audit1Img from "../assets/images/audit_tablet_1.webp";
-import audit2Img from "../assets/images/audit_tablet_2.webp";
-import audit3Img from "../assets/images/audit_tablet_3.webp";
-import audit4Img from "../assets/images/audit_tablet_4.webp";
 import axelormcpActiviteSankeyImg from "../assets/images/axelor_mcp_activite_sankey.webp";
 import axelormcpArchitectureImg from "../assets/images/axelor_mcp_architecture.webp";
 import axelormcpCaParEquipeImg from "../assets/images/axelor_mcp_ca_par_equipe.webp";
 import axelormcpProfilClientsImg from "../assets/images/axelor_mcp_profil_clients.webp";
-import blacksygnus1Img from "../assets/images/blacksygnus_1.webp";
-import blacksygnus2Img from "../assets/images/blacksygnus_2.png";
-import blacksygnus3Img from "../assets/images/blacksygnus_3.png";
-import blacksygnus4Img from "../assets/images/blacksygnus_4.png";
 import effitech1Img from "../assets/images/effitech1.webp";
 import effitech2Img from "../assets/images/effitech2.webp";
 import effitech3Img from "../assets/images/effitech3.webp";
@@ -17,8 +9,6 @@ import effitechmobile1Img from "../assets/images/effitechmobile1.webp";
 import effitechmobile2Img from "../assets/images/effitechmobile2.webp";
 import effitechmobile3Img from "../assets/images/effitechmobile3.webp";
 import effitechmobile4Img from "../assets/images/effitechmobile4.webp";
-import et2i1Img from "../assets/images/et2i_1.webp";
-import et2i2Img from "../assets/images/et2i_2.png";
 import ficheqs1Img from "../assets/images/ficheqs1.webp";
 import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
@@ -88,118 +78,6 @@ export const projects: Project[] = [
                         alt: "Treemap généré par Claude via l'outil render_diagram : CA facturé de l'année réparti par équipe (données anonymisées)",
                         width: 1600,
                         height: 900,
-                    },
-                ],
-            },
-        ],
-    },
-    {
-        id: "blacksygnus",
-        name: "BlackSygnus",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "Plateforme SaaS pour centraliser les analyses de risques, suivre les actions correctives et générer les rapports DUERP et AMDEC. Avec un serveur MCP qui connecte ses données à Claude pour des analyses assistées par l'IA.",
-        tags: ["Analyse de risques", "SaaS", "Serveur MCP"],
-        link: { href: "https://blacksygnus.com", label: "Voir" },
-        screenshotRows: [
-            {
-                variant: "desktop",
-                screenshots: [
-                    {
-                        src: blacksygnus1Img,
-                        alt: "Page d'accueil de BlackSygnus présentant l'analyse de risques centralisée et le suivi des actions",
-                        width: 2400,
-                        height: 1350,
-                    },
-                    {
-                        src: blacksygnus2Img,
-                        alt: "Tableau de bord BlackSygnus avec matrices de risques, indicateurs clés et répartitions par famille et par unité",
-                        width: 1200,
-                        height: 650,
-                    },
-                ],
-            },
-            {
-                variant: "desktop",
-                screenshots: [
-                    {
-                        src: blacksygnus3Img,
-                        alt: "Liste des risques identifiés dans BlackSygnus avec structure, danger, famille, unité de travail et niveaux de risque brut et résiduel",
-                        width: 2528,
-                        height: 1306,
-                    },
-                    {
-                        src: blacksygnus4Img,
-                        alt: "Formulaire de création d'un nouveau risque dans BlackSygnus avec l'évaluation initiale en gravité, fréquence et détection",
-                        width: 2528,
-                        height: 1306,
-                    },
-                ],
-            },
-        ],
-    },
-    {
-        id: "audit",
-        name: "Audit",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "PWA mobile-first pour numériser les formulaires de sécurité en milieu industriel. Remplissage, validation et envoi en PDF par e-mail, même hors ligne.",
-        tags: ["React", "Node.js", "PostgreSQL", "PWA"],
-        screenshotRows: [
-            {
-                variant: "tablet",
-                screenshots: [
-                    {
-                        src: audit1Img,
-                        alt: "Écran d'accueil de l'application Audit sur tablette avec les boutons de création et de consultation des audits",
-                        width: 1536,
-                        height: 2048,
-                    },
-                    {
-                        src: audit2Img,
-                        alt: "Checklist d'un audit sécurité sur tablette avec les notations Bon / Insuffisant / Non concerné",
-                        width: 1536,
-                        height: 2048,
-                    },
-                    {
-                        src: audit3Img,
-                        alt: "Liste des audits validés dans l'application Audit sur tablette",
-                        width: 1536,
-                        height: 2048,
-                    },
-                    {
-                        src: audit4Img,
-                        alt: "Rapport d'audit validé sur tablette avec un bouton d'envoi par e-mail",
-                        width: 1536,
-                        height: 2048,
-                    },
-                ],
-            },
-        ],
-    },
-    {
-        id: "et2i",
-        name: "ET2i",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "Refonte du site d'une entreprise de services industriels, avec portail client et configurateur de devis connecté à l'ERP. Utilisable sur tablette pour saisir les demandes directement chez le client.",
-        tags: ["Web", "Intégration ERP", "Portail client"],
-        link: { href: "https://et2i.net/", label: "Voir" },
-        screenshotRows: [
-            {
-                variant: "desktop",
-                screenshots: [
-                    {
-                        src: et2i1Img,
-                        alt: "Page d'accueil d'ET2i, bureau d'études industriel, avec un estimateur de coût de projet",
-                        width: 2400,
-                        height: 1350,
-                    },
-                    {
-                        src: et2i2Img,
-                        alt: "Estimateur de projet ET2i résumant une demande de topographie et d'acquisition 3D",
-                        width: 1200,
-                        height: 650,
                     },
                 ],
             },
