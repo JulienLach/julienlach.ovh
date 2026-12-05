@@ -82,7 +82,7 @@
             "description": "Plugin Obsidian publié sur le store officiel, qui transforme une note en dashboard de budget mensuel éditable : revenus, dépenses, épargne et investissements par personne, avec graphiques. Les données restent dans la note, en JSON.",
             "screenshots": {
                 "dashboardDark": "Dashboard du plugin Budget dans Obsidian en thème sombre : une colonne par personne avec revenus, dépenses, versement au compte commun, épargne et synthèse du reste à vivre",
-                "dashboardLight": "Le même dashboard Budget en thème clair, qui suit automatiquement le thème actif d'Obsidian",
+                "sourceSplit": "La même note ouverte en deux volets : à gauche le bloc budget en JSON brut, à droite le dashboard qu'il génère. La note est la seule source de vérité, chaque modification dans le dashboard réécrit le JSON",
                 "investments": "Section investissements du plugin Budget : répartition en graphique donut par personne et plafonds d'épargne affichés en barres de progression",
                 "expenseBreakdown": "Autres frais, total du foyer et répartition des dépenses en donut par personne dans le plugin Budget"
             }

@@ -24,9 +24,9 @@ import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
 import ficheqs4Img from "../assets/images/ficheqs4.webp";
 import obsidianBudgetDashboardDarkImg from "../assets/images/obsidian_budget_dashboard_dark.webp";
-import obsidianBudgetDashboardLightImg from "../assets/images/obsidian_budget_dashboard_light.webp";
 import obsidianBudgetExpenseBreakdownImg from "../assets/images/obsidian_budget_expense_breakdown.webp";
 import obsidianBudgetInvestmentsImg from "../assets/images/obsidian_budget_investments.webp";
+import obsidianBudgetSourceSplitImg from "../assets/images/obsidian_budget_source_split.webp";
 
 // Les libellés affichés vivent dans src/locales/*.json (clés status.*, tags.*, link.*, projects.<id>.*).
 export type ProjectStatus = "live" | "wip" | "opensource";
@@ -150,8 +150,8 @@ export const projects: Project[] = [
                         height: 1725,
                     },
                     {
-                        src: obsidianBudgetDashboardLightImg,
-                        altKey: "dashboardLight",
+                        src: obsidianBudgetSourceSplitImg,
+                        altKey: "sourceSplit",
                         width: 2400,
                         height: 1725,
                     },

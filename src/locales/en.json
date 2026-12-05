@@ -82,7 +82,7 @@
             "description": "Obsidian plugin, listed in the official community plugin directory, that turns a note into an editable monthly budget dashboard: income, expenses, savings and investments per person, with charts. All data stays in the note as plain JSON.",
             "screenshots": {
                 "dashboardDark": "Budget plugin dashboard in Obsidian's dark theme: one column per person with income, expenses, joint account transfer, savings and a left-to-live-on summary",
-                "dashboardLight": "The same Budget dashboard in the light theme, automatically matching Obsidian's active theme",
+                "sourceSplit": "The same note in two panes: the raw JSON budget block on the left, the dashboard it renders on the right. The note is the single source of truth, and every edit in the dashboard rewrites the JSON",
                 "investments": "Budget plugin investments section: per-person doughnut chart breakdown and savings ceilings shown as progress bars",
                 "expenseBreakdown": "Other costs, household total and per-person expense breakdown doughnuts in the Budget plugin"
             }
