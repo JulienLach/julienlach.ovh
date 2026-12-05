@@ -136,7 +136,7 @@ export const projects: Project[] = [
     {
         id: "obsidian-budget",
         name: "Obsidian Budget",
-        statuses: ["live", "opensource"],
+        statuses: ["wip", "opensource"],
         tags: ["obsidianPlugin", "personalFinance", "dashboard", "typescript"],
         link: { href: "https://community.obsidian.md/plugins/budget", label: "view" },
         screenshotRows: [
