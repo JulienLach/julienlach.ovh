@@ -505,13 +505,23 @@ img {
     color: var(--accent);
 }
 
-/* Switch de langue FR / EN, aligné à droite de la ligne du titre */
+/* Switch de langue FR / EN : pastille alignée à droite de la ligne du titre */
 .lang-switch {
     margin-left: auto;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.85em;
+    gap: 0.35em;
+    font-size: 0.8em;
+    border: 1px solid color-mix(in srgb, var(--accent) 37%, transparent);
+    border-radius: 99px;
+    padding: 0.1em 0.6em;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+.lang-switch:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
 }
 .lang-switch button {
     font: inherit;
@@ -525,7 +535,7 @@ img {
 .lang-switch button + button::before {
     content: "/";
     color: var(--dim);
-    margin-right: 0.4rem;
+    margin-right: 0.35em;
 }
 .lang-switch button:hover {
     color: var(--fg);
