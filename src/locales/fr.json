@@ -1,0 +1,116 @@
+{
+    "meta": {
+        "title": "Julien Lach - Développeur",
+        "description": "Julien Lach - développeur d'applications en France. Je conçois des applications web, des outils d'automatisation et des workflows assistés par l'IA avec TypeScript, React et Node.js."
+    },
+    "header": {
+        "language": "Langue"
+    },
+    "profile": {
+        "title": "Développeur",
+        "workStatus": "En poste chez ACAI",
+        "stack": "Applications web, workflows et intégrations IA pour les entreprises."
+    },
+    "intro": {
+        "p1": "Développeur d'applications basé en France, j'accompagne les équipes et les entreprises dans l'évolution de leurs process : je conçois, développe et déploie des outils sur mesure qui répondent à de vrais besoins métier.",
+        "p2": "Mes derniers projets : plateformes SaaS, intégrations ERP et PWA mobiles. J'y ajoute souvent un serveur MCP, pour que l'outil se pilote aussi en langage naturel."
+    },
+    "sections": {
+        "technologies": "Technologies",
+        "projects": "Projets"
+    },
+    "github": {
+        "active": "Actif sur GitHub {{time}}",
+        "justNow": "à l'instant",
+        "minutesAgo": "il y a {{count}} min",
+        "hoursAgo": "il y a {{count}} h",
+        "daysAgo": "il y a {{count}} j"
+    },
+    "notFound": {
+        "title": "Page introuvable",
+        "message": "Page introuvable.",
+        "backHome": "← retour à l'accueil"
+    },
+    "status": {
+        "live": "Live",
+        "wip": "Side project",
+        "opensource": "Open source"
+    },
+    "link": {
+        "github": "GitHub",
+        "view": "Voir"
+    },
+    "tags": {
+        "mcpServer": "Serveur MCP",
+        "erp": "ERP",
+        "dashboard": "Dashboard",
+        "automation": "Automatisation",
+        "riskAnalysis": "Analyse de risques",
+        "saas": "SaaS",
+        "react": "React",
+        "nodejs": "Node.js",
+        "postgresql": "PostgreSQL",
+        "pwa": "PWA",
+        "docker": "Docker",
+        "web": "Web",
+        "erpIntegration": "Intégration ERP",
+        "customerPortal": "Portail client"
+    },
+    "projects": {
+        "axelor-mcp": {
+            "description": "Serveur MCP local pour interroger Axelor depuis Claude Desktop / Claude code CLI : partenaires, commandes, factures, feuilles de temps et générer des dashboards de suivis complets.",
+            "screenshots": {
+                "architecture": "Schéma d'architecture du serveur Axelor MCP : Claude Desktop lance le processus Node.js, qui appelle l'un des 33 outils validés par Zod via JSON-RPC sur stdio, lesquels interrogent l'API REST d'Axelor",
+                "activitySankey": "Diagramme sankey généré par Claude via l'outil render_diagram : activité de la semaine répartie entre commandes confirmées et devis en attente, puis par client (données anonymisées)",
+                "customerProfile": "Diagramme radar généré par Claude via l'outil render_diagram : profil des principaux clients selon leur part de l'activité, du commandé, du devisé et des documents (données anonymisées)",
+                "revenueByTeam": "Treemap généré par Claude via l'outil render_diagram : CA facturé de l'année réparti par équipe (données anonymisées)"
+            }
+        },
+        "blacksygnus": {
+            "description": "Plateforme SaaS pour centraliser les analyses de risques, suivre les actions correctives et générer les rapports DUERP et AMDEC. Avec un serveur MCP qui connecte ses données à Claude pour des analyses assistées par l'IA.",
+            "screenshots": {
+                "home": "Page d'accueil de BlackSygnus présentant l'analyse de risques centralisée et le suivi des actions",
+                "dashboard": "Tableau de bord BlackSygnus avec matrices de risques, indicateurs clés et répartitions par famille et par unité",
+                "riskList": "Liste des risques identifiés dans BlackSygnus avec structure, danger, famille, unité de travail et niveaux de risque brut et résiduel",
+                "riskForm": "Formulaire de création d'un nouveau risque dans BlackSygnus avec l'évaluation initiale en gravité, fréquence et détection"
+            }
+        },
+        "audit": {
+            "description": "PWA mobile-first pour numériser les formulaires de sécurité en milieu industriel. Remplissage, validation et envoi en PDF par e-mail, même hors ligne.",
+            "screenshots": {
+                "home": "Écran d'accueil de l'application Audit sur tablette avec les boutons de création et de consultation des audits",
+                "checklist": "Checklist d'un audit sécurité sur tablette avec les notations Bon / Insuffisant / Non concerné",
+                "validatedList": "Liste des audits validés dans l'application Audit sur tablette",
+                "report": "Rapport d'audit validé sur tablette avec un bouton d'envoi par e-mail"
+            }
+        },
+        "et2i": {
+            "description": "Refonte du site d'une entreprise de services industriels, avec portail client et configurateur de devis connecté à l'ERP. Utilisable sur tablette pour saisir les demandes directement chez le client.",
+            "screenshots": {
+                "home": "Page d'accueil d'ET2i, bureau d'études industriel, avec un estimateur de coût de projet",
+                "estimator": "Estimateur de projet ET2i résumant une demande de topographie et d'acquisition 3D"
+            }
+        },
+        "ficheqs": {
+            "description": "PWA mobile-first pour numériser les fiches qualité et sécurité dans l'immobilier. Remplissage, validation et envoi en PDF par e-mail, sur le terrain.",
+            "screenshots": {
+                "home": "Écran d'accueil de l'application mobile FichesQS avec les boutons pour créer ou consulter les fiches qualité et sécurité",
+                "validatedList": "Liste des fiches qualité et sécurité validées par logement dans l'application mobile FichesQS",
+                "validatedForm": "Fiche qualité et sécurité validée dans FichesQS avec un bouton d'envoi par e-mail",
+                "menu": "Menu de navigation de l'application mobile FichesQS avec les options de compte et de déconnexion"
+            }
+        },
+        "effitech": {
+            "description": "PWA de gestion d'interventions terrain : planning des techniciens, clients, employés et rapports signés avec documents techniques.",
+            "screenshots": {
+                "calendar": "Calendrier EffiTech listant les interventions planifiées avec les colonnes client, statut et technicien",
+                "interventionDetail": "Panneau de détail d'une intervention EffiTech avec les informations client, planning et travaux à réaliser",
+                "employees": "Annuaire des employés EffiTech présentant les techniciens et leurs coordonnées",
+                "mobileAppointments": "Liste mobile EffiTech des rendez-vous, codés par couleur selon le statut",
+                "mobileCalendar": "Calendrier mobile EffiTech avec les rendez-vous colorés de la journée d'un technicien",
+                "mobileAppointmentDetail": "Détail d'un rendez-vous mobile EffiTech avec client, adresse et description des travaux",
+                "mobileReport": "Rapport d'intervention mobile EffiTech avec signature du technicien et du client"
+            }
+        }
+    }
+}

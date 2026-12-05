@@ -145,6 +145,7 @@ img {
     }
 }
 .bio {
+    flex: 1; /* occupe toute la largeur pour que le switch de langue puisse s'aligner à droite */
     display: flex;
     flex-direction: column;
     gap: 0.2rem;
@@ -526,6 +527,35 @@ img {
     font-weight: normal;
 }
 .home:hover {
+    color: var(--accent);
+}
+
+/* Switch de langue FR / EN, aligné à droite de la ligne du titre */
+.lang-switch {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85em;
+}
+.lang-switch button {
+    font: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--dim);
+    cursor: pointer;
+    transition: color 0.15s;
+}
+.lang-switch button + button::before {
+    content: "/";
+    color: var(--dim);
+    margin-right: 0.4rem;
+}
+.lang-switch button:hover {
+    color: var(--fg);
+}
+.lang-switch button.active {
     color: var(--accent);
 }
 

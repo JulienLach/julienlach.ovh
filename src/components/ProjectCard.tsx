@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
 import type { Project } from '../data/projects';
 
@@ -14,47 +15,52 @@ type Props = {
 
 export default function ProjectCard({ project, onOpenLightbox }: Props) {
 	const { ref, visible } = useRevealOnScroll<HTMLLIElement>();
+	const { t } = useTranslation();
+	const projectKey = `projects.${project.id}`;
 
 	return (
 		<li ref={ref} id={project.id} className={`project-card${visible ? ' visible' : ''}`}>
 			{project.screenshotRows.map((row, rowIndex) => (
 				<div className="project-screenshots-row" key={rowIndex}>
-					{row.screenshots.map((shot) => (
-						<div
-							className="screenshot-wrap"
-							key={shot.src}
-							onClick={() => onOpenLightbox(shot)}
-						>
-							<img
-								src={shot.src}
-								alt={shot.alt}
-								width={shot.width}
-								height={shot.height}
-								loading="lazy"
-								className={SCREENSHOT_CLASS[row.variant]}
-							/>
-						</div>
-					))}
+					{row.screenshots.map((shot) => {
+						const alt = t(`${projectKey}.screenshots.${shot.altKey}`);
+						return (
+							<div
+								className="screenshot-wrap"
+								key={shot.src}
+								onClick={() => onOpenLightbox({ src: shot.src, alt })}
+							>
+								<img
+									src={shot.src}
+									alt={alt}
+									width={shot.width}
+									height={shot.height}
+									loading="lazy"
+									className={SCREENSHOT_CLASS[row.variant]}
+								/>
+							</div>
+						);
+					})}
 				</div>
 			))}
 			<div className="project-header">
 				<h3 className="project-name">{project.name}</h3>
 				{project.statuses.map((status) => (
-					<span className={`project-status ${status.type}`} key={status.label}>
-						{status.label}
+					<span className={`project-status ${status}`} key={status}>
+						{t(`status.${status}`)}
 					</span>
 				))}
 			</div>
-			<p className="project-desc">{project.description}</p>
+			<p className="project-desc">{t(`${projectKey}.description`)}</p>
 			<div className="project-footer">
 				<ul className="project-tags">
 					{project.tags.map((tag) => (
-						<li key={tag}>{tag}</li>
+						<li key={tag}>{t(`tags.${tag}`)}</li>
 					))}
 				</ul>
 				{project.link && (
 					<a href={project.link.href} target="_blank" rel="noopener" className="project-link">
-						{project.link.label}
+						{t(`link.${project.link.label}`)}
 						<svg
 							xmlns="http://www.w3.org/2000/svg"
 							width="12"

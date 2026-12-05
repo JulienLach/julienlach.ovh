@@ -24,23 +24,21 @@ import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
 import ficheqs4Img from "../assets/images/ficheqs4.webp";
 
-export type ProjectStatus = {
-    label: string;
-    type: "live" | "wip" | "opensource";
-};
+// Les libellés affichés vivent dans src/locales/*.json (clés status.*, tags.*, link.*, projects.<id>.*).
+export type ProjectStatus = "live" | "wip" | "opensource";
 
 export type ScreenshotRow = {
     variant: "desktop" | "tablet" | "mobile";
-    screenshots: { src: string; alt: string; width: number; height: number }[];
+    // altKey → projects.<id>.screenshots.<altKey>
+    screenshots: { src: string; altKey: string; width: number; height: number }[];
 };
 
 export type Project = {
     id: string;
     name: string;
     statuses: ProjectStatus[];
-    description: string;
     tags: string[];
-    link?: { href: string; label: string };
+    link?: { href: string; label: "github" | "view" };
     screenshotRows: ScreenshotRow[];
 };
 
@@ -48,27 +46,22 @@ export const projects: Project[] = [
     {
         id: "axelor-mcp",
         name: "Axelor MCP",
-        statuses: [
-            { label: "Side project", type: "wip" },
-            { label: "Open source", type: "opensource" },
-        ],
-        description:
-            "Serveur MCP local pour interroger Axelor depuis Claude Desktop / Claude code CLI : partenaires, commandes, factures, feuilles de temps et générer des dashboards de suivis complets.",
-        tags: ["Serveur MCP", "ERP", "Dashboard", "Automatisation"],
-        link: { href: "https://github.com/JulienLach/axelor-mcp", label: "GitHub" },
+        statuses: ["wip", "opensource"],
+        tags: ["mcpServer", "erp", "dashboard", "automation"],
+        link: { href: "https://github.com/JulienLach/axelor-mcp", label: "github" },
         screenshotRows: [
             {
                 variant: "desktop",
                 screenshots: [
                     {
                         src: axelormcpArchitectureImg,
-                        alt: "Schéma d'architecture du serveur Axelor MCP : Claude Desktop lance le processus Node.js, qui appelle l'un des 33 outils validés par Zod via JSON-RPC sur stdio, lesquels interrogent l'API REST d'Axelor",
+                        altKey: "architecture",
                         width: 2184,
                         height: 2448,
                     },
                     {
                         src: axelormcpActiviteSankeyImg,
-                        alt: "Diagramme sankey généré par Claude via l'outil render_diagram : activité de la semaine répartie entre commandes confirmées et devis en attente, puis par client (données anonymisées)",
+                        altKey: "activitySankey",
                         width: 1600,
                         height: 900,
                     },
@@ -79,13 +72,13 @@ export const projects: Project[] = [
                 screenshots: [
                     {
                         src: axelormcpProfilClientsImg,
-                        alt: "Diagramme radar généré par Claude via l'outil render_diagram : profil des principaux clients selon leur part de l'activité, du commandé, du devisé et des documents (données anonymisées)",
+                        altKey: "customerProfile",
                         width: 1600,
                         height: 900,
                     },
                     {
                         src: axelormcpCaParEquipeImg,
-                        alt: "Treemap généré par Claude via l'outil render_diagram : CA facturé de l'année réparti par équipe (données anonymisées)",
+                        altKey: "revenueByTeam",
                         width: 1600,
                         height: 900,
                     },
@@ -96,24 +89,22 @@ export const projects: Project[] = [
     {
         id: "blacksygnus",
         name: "BlackSygnus",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "Plateforme SaaS pour centraliser les analyses de risques, suivre les actions correctives et générer les rapports DUERP et AMDEC. Avec un serveur MCP qui connecte ses données à Claude pour des analyses assistées par l'IA.",
-        tags: ["Analyse de risques", "SaaS", "Serveur MCP"],
-        link: { href: "https://blacksygnus.com", label: "Voir" },
+        statuses: ["live"],
+        tags: ["riskAnalysis", "saas", "mcpServer"],
+        link: { href: "https://blacksygnus.com", label: "view" },
         screenshotRows: [
             {
                 variant: "desktop",
                 screenshots: [
                     {
                         src: blacksygnus1Img,
-                        alt: "Page d'accueil de BlackSygnus présentant l'analyse de risques centralisée et le suivi des actions",
+                        altKey: "home",
                         width: 2400,
                         height: 1350,
                     },
                     {
                         src: blacksygnus2Img,
-                        alt: "Tableau de bord BlackSygnus avec matrices de risques, indicateurs clés et répartitions par famille et par unité",
+                        altKey: "dashboard",
                         width: 1200,
                         height: 650,
                     },
@@ -124,13 +115,13 @@ export const projects: Project[] = [
                 screenshots: [
                     {
                         src: blacksygnus3Img,
-                        alt: "Liste des risques identifiés dans BlackSygnus avec structure, danger, famille, unité de travail et niveaux de risque brut et résiduel",
+                        altKey: "riskList",
                         width: 2528,
                         height: 1306,
                     },
                     {
                         src: blacksygnus4Img,
-                        alt: "Formulaire de création d'un nouveau risque dans BlackSygnus avec l'évaluation initiale en gravité, fréquence et détection",
+                        altKey: "riskForm",
                         width: 2528,
                         height: 1306,
                     },
@@ -141,35 +132,33 @@ export const projects: Project[] = [
     {
         id: "audit",
         name: "Audit",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "PWA mobile-first pour numériser les formulaires de sécurité en milieu industriel. Remplissage, validation et envoi en PDF par e-mail, même hors ligne.",
-        tags: ["React", "Node.js", "PostgreSQL", "PWA"],
+        statuses: ["live"],
+        tags: ["react", "nodejs", "postgresql", "pwa"],
         screenshotRows: [
             {
                 variant: "tablet",
                 screenshots: [
                     {
                         src: audit1Img,
-                        alt: "Écran d'accueil de l'application Audit sur tablette avec les boutons de création et de consultation des audits",
+                        altKey: "home",
                         width: 1536,
                         height: 2048,
                     },
                     {
                         src: audit2Img,
-                        alt: "Checklist d'un audit sécurité sur tablette avec les notations Bon / Insuffisant / Non concerné",
+                        altKey: "checklist",
                         width: 1536,
                         height: 2048,
                     },
                     {
                         src: audit3Img,
-                        alt: "Liste des audits validés dans l'application Audit sur tablette",
+                        altKey: "validatedList",
                         width: 1536,
                         height: 2048,
                     },
                     {
                         src: audit4Img,
-                        alt: "Rapport d'audit validé sur tablette avec un bouton d'envoi par e-mail",
+                        altKey: "report",
                         width: 1536,
                         height: 2048,
                     },
@@ -180,24 +169,22 @@ export const projects: Project[] = [
     {
         id: "et2i",
         name: "ET2i",
-        statuses: [{ label: "Live", type: "live" }],
-        description:
-            "Refonte du site d'une entreprise de services industriels, avec portail client et configurateur de devis connecté à l'ERP. Utilisable sur tablette pour saisir les demandes directement chez le client.",
-        tags: ["Web", "Intégration ERP", "Portail client"],
-        link: { href: "https://et2i.net/", label: "Voir" },
+        statuses: ["live"],
+        tags: ["web", "erpIntegration", "customerPortal"],
+        link: { href: "https://et2i.net/", label: "view" },
         screenshotRows: [
             {
                 variant: "desktop",
                 screenshots: [
                     {
                         src: et2i1Img,
-                        alt: "Page d'accueil d'ET2i, bureau d'études industriel, avec un estimateur de coût de projet",
+                        altKey: "home",
                         width: 2400,
                         height: 1350,
                     },
                     {
                         src: et2i2Img,
-                        alt: "Estimateur de projet ET2i résumant une demande de topographie et d'acquisition 3D",
+                        altKey: "estimator",
                         width: 1200,
                         height: 650,
                     },
@@ -208,35 +195,33 @@ export const projects: Project[] = [
     {
         id: "ficheqs",
         name: "FicheQS",
-        statuses: [{ label: "Side project", type: "wip" }],
-        description:
-            "PWA mobile-first pour numériser les fiches qualité et sécurité dans l'immobilier. Remplissage, validation et envoi en PDF par e-mail, sur le terrain.",
-        tags: ["React", "Node.js", "PostgreSQL", "PWA"],
+        statuses: ["wip"],
+        tags: ["react", "nodejs", "postgresql", "pwa"],
         screenshotRows: [
             {
                 variant: "mobile",
                 screenshots: [
                     {
                         src: ficheqs1Img,
-                        alt: "Écran d'accueil de l'application mobile FichesQS avec les boutons pour créer ou consulter les fiches qualité et sécurité",
+                        altKey: "home",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: ficheqs4Img,
-                        alt: "Liste des fiches qualité et sécurité validées par logement dans l'application mobile FichesQS",
+                        altKey: "validatedList",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: ficheqs3Img,
-                        alt: "Fiche qualité et sécurité validée dans FichesQS avec un bouton d'envoi par e-mail",
+                        altKey: "validatedForm",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: ficheqs2Img,
-                        alt: "Menu de navigation de l'application mobile FichesQS avec les options de compte et de déconnexion",
+                        altKey: "menu",
                         width: 700,
                         height: 1379,
                     },
@@ -247,29 +232,27 @@ export const projects: Project[] = [
     {
         id: "effitech",
         name: "EffiTech",
-        statuses: [{ label: "Side project", type: "wip" }],
-        description:
-            "PWA de gestion d'interventions terrain : planning des techniciens, clients, employés et rapports signés avec documents techniques.",
-        tags: ["React", "Node.js", "PostgreSQL", "Docker"],
+        statuses: ["wip"],
+        tags: ["react", "nodejs", "postgresql", "docker"],
         screenshotRows: [
             {
                 variant: "desktop",
                 screenshots: [
                     {
                         src: effitech1Img,
-                        alt: "Calendrier EffiTech listant les interventions planifiées avec les colonnes client, statut et technicien",
+                        altKey: "calendar",
                         width: 1200,
                         height: 646,
                     },
                     {
                         src: effitech2Img,
-                        alt: "Panneau de détail d'une intervention EffiTech avec les informations client, planning et travaux à réaliser",
+                        altKey: "interventionDetail",
                         width: 1200,
                         height: 647,
                     },
                     {
                         src: effitech3Img,
-                        alt: "Annuaire des employés EffiTech présentant les techniciens et leurs coordonnées",
+                        altKey: "employees",
                         width: 1200,
                         height: 646,
                     },
@@ -280,25 +263,25 @@ export const projects: Project[] = [
                 screenshots: [
                     {
                         src: effitechmobile4Img,
-                        alt: "Liste mobile EffiTech des rendez-vous, codés par couleur selon le statut",
+                        altKey: "mobileAppointments",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: effitechmobile1Img,
-                        alt: "Calendrier mobile EffiTech avec les rendez-vous colorés de la journée d'un technicien",
+                        altKey: "mobileCalendar",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: effitechmobile3Img,
-                        alt: "Détail d'un rendez-vous mobile EffiTech avec client, adresse et description des travaux",
+                        altKey: "mobileAppointmentDetail",
                         width: 700,
                         height: 1379,
                     },
                     {
                         src: effitechmobile2Img,
-                        alt: "Rapport d'intervention mobile EffiTech avec signature du technicien et du client",
+                        altKey: "mobileReport",
                         width: 700,
                         height: 1379,
                     },

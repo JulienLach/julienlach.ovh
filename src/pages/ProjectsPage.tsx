@@ -1,18 +1,17 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import GithubActivity from "../components/GithubActivity";
+import LanguageSwitch from "../components/LanguageSwitch";
 import Lightbox from "../components/Lightbox";
 import ProjectCard from "../components/ProjectCard";
 import avatarImg from "../assets/images/avatar.webp";
-import { SITE_TITLE } from "../consts";
 import { projects } from "../data/projects";
 import { TECH_STACK } from "../data/techStack";
 import { useDocumentHead } from "../hooks/useDocumentHead";
 
 export default function ProjectsPage() {
-    useDocumentHead(
-        `${SITE_TITLE} - Développeur`,
-        "Julien Lach - développeur d'applications en France. Je conçois des applications web, des outils d'automatisation et des workflows assistés par l'IA avec TypeScript, React et Node.js.",
-    );
+    const { t } = useTranslation();
+    useDocumentHead(t("meta.title"), t("meta.description"));
 
     const [lightboxImage, setLightboxImage] = useState<{ src: string; alt: string } | null>(null);
 
@@ -27,14 +26,14 @@ export default function ProjectsPage() {
                             <span className="title-separator" aria-hidden="true">
                                 -
                             </span>
-                            <span className="title">Développeur</span>
+                            <span className="title">{t("profile.title")}</span>
                             <a
                                 href="https://www.linkedin.com/company/acai-france/posts/"
                                 target="_blank"
                                 rel="noopener"
                                 className="work-status"
                             >
-                                En poste chez ACAI
+                                {t("profile.workStatus")}
                                 <svg
                                     xmlns="http://www.w3.org/2000/svg"
                                     width="12"
@@ -50,9 +49,10 @@ export default function ProjectsPage() {
                                     <path d="M7 17 17 7" />
                                 </svg>
                             </a>
+                            <LanguageSwitch />
                         </div>
                         <span className="stack">
-                            Applications web, workflows et intégrations IA pour les entreprises.
+                            {t("profile.stack")}
                         </span>
                         <div className="social">
                             <a href="https://github.com/JulienLach" target="_blank" rel="noopener" aria-label="GitHub">
@@ -114,18 +114,11 @@ export default function ProjectsPage() {
                     </div>
                 </section>
                 <section className="intro">
-                    <p>
-                        Développeur d'applications basé en France, j'accompagne les équipes et les entreprises dans
-                        l'évolution de leurs process : je conçois, développe et déploie des outils sur mesure qui
-                        répondent à de vrais besoins métier.
-                    </p>
-                    <p>
-                        Mes derniers projets : plateformes SaaS, intégrations ERP et PWA mobiles. J'y ajoute souvent un
-                        serveur MCP, pour que l'outil se pilote aussi en langage naturel.
-                    </p>
+                    <p>{t("intro.p1")}</p>
+                    <p>{t("intro.p2")}</p>
                 </section>
                 <section className="working-with">
-                    <h2>Technologies</h2>
+                    <h2>{t("sections.technologies")}</h2>
                     <ul className="techList">
                         {TECH_STACK.map((tech) => (
                             <li key={tech.name}>
@@ -136,7 +129,7 @@ export default function ProjectsPage() {
                         ))}
                     </ul>
                 </section>
-                <h2>Projets</h2>
+                <h2>{t("sections.projects")}</h2>
                 <ul className="project-list">
                     {projects.map((project) => (
                         <ProjectCard key={project.id} project={project} onOpenLightbox={setLightboxImage} />

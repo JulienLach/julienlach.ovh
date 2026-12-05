@@ -1,18 +1,20 @@
+import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import Header from '../components/Header';
 import { SITE_TITLE } from '../consts';
 import { useDocumentHead } from '../hooks/useDocumentHead';
 
 export default function NotFoundPage() {
-	useDocumentHead(`Page introuvable - ${SITE_TITLE}`, 'Page introuvable', true);
+	const { t } = useTranslation();
+	useDocumentHead(`${t('notFound.title')} - ${SITE_TITLE}`, t('notFound.title'), true);
 
 	return (
 		<>
 			<Header />
 			<main>
-				<p>Page introuvable.</p>
+				<p>{t('notFound.message')}</p>
 				<p>
-					<Link to="/">← retour à l&apos;accueil</Link>
+					<Link to="/">{t('notFound.backHome')}</Link>
 				</p>
 			</main>
 		</>
