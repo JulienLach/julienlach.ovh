@@ -23,6 +23,10 @@ import ficheqs1Img from "../assets/images/ficheqs1.webp";
 import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
 import ficheqs4Img from "../assets/images/ficheqs4.webp";
+import obsidianBudgetDashboardDarkImg from "../assets/images/obsidian_budget_dashboard_dark.webp";
+import obsidianBudgetDashboardLightImg from "../assets/images/obsidian_budget_dashboard_light.webp";
+import obsidianBudgetExpenseBreakdownImg from "../assets/images/obsidian_budget_expense_breakdown.webp";
+import obsidianBudgetInvestmentsImg from "../assets/images/obsidian_budget_investments.webp";
 
 // Les libellés affichés vivent dans src/locales/*.json (clés status.*, tags.*, link.*, projects.<id>.*).
 export type ProjectStatus = "live" | "wip" | "opensource";
@@ -124,6 +128,49 @@ export const projects: Project[] = [
                         altKey: "riskForm",
                         width: 2528,
                         height: 1306,
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: "obsidian-budget",
+        name: "Obsidian Budget",
+        statuses: ["live", "opensource"],
+        tags: ["obsidianPlugin", "personalFinance", "dashboard", "typescript"],
+        link: { href: "https://community.obsidian.md/plugins/budget", label: "view" },
+        screenshotRows: [
+            {
+                variant: "desktop",
+                screenshots: [
+                    {
+                        src: obsidianBudgetDashboardDarkImg,
+                        altKey: "dashboardDark",
+                        width: 2400,
+                        height: 1725,
+                    },
+                    {
+                        src: obsidianBudgetDashboardLightImg,
+                        altKey: "dashboardLight",
+                        width: 2400,
+                        height: 1725,
+                    },
+                ],
+            },
+            {
+                variant: "desktop",
+                screenshots: [
+                    {
+                        src: obsidianBudgetInvestmentsImg,
+                        altKey: "investments",
+                        width: 2400,
+                        height: 908,
+                    },
+                    {
+                        src: obsidianBudgetExpenseBreakdownImg,
+                        altKey: "expenseBreakdown",
+                        width: 2400,
+                        height: 1073,
                     },
                 ],
             },

@@ -54,7 +54,10 @@
         "docker": "Docker",
         "web": "Web",
         "erpIntegration": "Intégration ERP",
-        "customerPortal": "Portail client"
+        "customerPortal": "Portail client",
+        "obsidianPlugin": "Plugin Obsidian",
+        "personalFinance": "Finances perso",
+        "typescript": "TypeScript"
     },
     "projects": {
         "axelor-mcp": {
@@ -73,6 +76,15 @@
                 "dashboard": "Tableau de bord BlackSygnus avec matrices de risques, indicateurs clés et répartitions par famille et par unité",
                 "riskList": "Liste des risques identifiés dans BlackSygnus avec structure, danger, famille, unité de travail et niveaux de risque brut et résiduel",
                 "riskForm": "Formulaire de création d'un nouveau risque dans BlackSygnus avec l'évaluation initiale en gravité, fréquence et détection"
+            }
+        },
+        "obsidian-budget": {
+            "description": "Plugin Obsidian publié sur le store officiel, qui transforme une note en dashboard de budget mensuel éditable : revenus, dépenses, épargne et investissements par personne, avec graphiques. Les données restent dans la note, en JSON.",
+            "screenshots": {
+                "dashboardDark": "Dashboard du plugin Budget dans Obsidian en thème sombre : une colonne par personne avec revenus, dépenses, versement au compte commun, épargne et synthèse du reste à vivre",
+                "dashboardLight": "Le même dashboard Budget en thème clair, qui suit automatiquement le thème actif d'Obsidian",
+                "investments": "Section investissements du plugin Budget : répartition en graphique donut par personne et plafonds d'épargne affichés en barres de progression",
+                "expenseBreakdown": "Autres frais, total du foyer et répartition des dépenses en donut par personne dans le plugin Budget"
             }
         },
         "audit": {

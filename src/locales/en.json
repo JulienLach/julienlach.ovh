@@ -54,7 +54,10 @@
         "docker": "Docker",
         "web": "Web",
         "erpIntegration": "ERP integration",
-        "customerPortal": "Customer portal"
+        "customerPortal": "Customer portal",
+        "obsidianPlugin": "Obsidian plugin",
+        "personalFinance": "Personal finance",
+        "typescript": "TypeScript"
     },
     "projects": {
         "axelor-mcp": {
@@ -73,6 +76,15 @@
                 "dashboard": "BlackSygnus dashboard with risk matrices, KPIs and breakdowns by category and work unit",
                 "riskList": "List of risks identified in BlackSygnus with site, hazard, category, work unit, and inherent and residual risk levels",
                 "riskForm": "New risk form in BlackSygnus with the initial assessment of severity, occurrence and detection"
+            }
+        },
+        "obsidian-budget": {
+            "description": "Obsidian plugin, listed in the official community plugin directory, that turns a note into an editable monthly budget dashboard: income, expenses, savings and investments per person, with charts. All data stays in the note as plain JSON.",
+            "screenshots": {
+                "dashboardDark": "Budget plugin dashboard in Obsidian's dark theme: one column per person with income, expenses, joint account transfer, savings and a left-to-live-on summary",
+                "dashboardLight": "The same Budget dashboard in the light theme, automatically matching Obsidian's active theme",
+                "investments": "Budget plugin investments section: per-person doughnut chart breakdown and savings ceilings shown as progress bars",
+                "expenseBreakdown": "Other costs, household total and per-person expense breakdown doughnuts in the Budget plugin"
             }
         },
         "audit": {
