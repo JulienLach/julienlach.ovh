@@ -534,16 +534,14 @@ img {
     align-items: center;
     gap: 0.35em;
     font-size: 0.8em;
-    border: 1px solid color-mix(in srgb, var(--accent) 37%, transparent);
-    border-radius: 99px;
-    padding: 0.1em 0.6em;
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+    /* Même bordure que les pastilles tech (.techList li) */
+    border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+    clip-path: var(--chamfer-sm);
+    padding: 0.15em 0.5em;
+    transition: border-color 0.2s ease;
 }
 .lang-switch:hover {
     border-color: var(--accent);
-    box-shadow: 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
 }
 .lang-switch button {
     font: inherit;
