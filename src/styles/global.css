@@ -370,9 +370,16 @@ img {
 }
 .project-header {
     display: flex;
+    flex-wrap: wrap; /* les pastilles passent à la ligne au lieu de déborder */
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.4rem 0.75rem;
     margin-bottom: 0.4rem;
+}
+/* Mobile : le nom prend toute la ligne, les pastilles s'alignent en dessous */
+@media (max-width: 600px) {
+    .project-name {
+        flex-basis: 100%;
+    }
 }
 .project-name {
     font-weight: 500;
@@ -386,6 +393,7 @@ img {
     border-radius: 99px;
     padding: 0.1em 0.55em;
     line-height: 1.6;
+    white-space: nowrap; /* "Side project" ne se coupe jamais en deux dans la pastille */
 }
 .project-status::before {
     content: "\25cf";
