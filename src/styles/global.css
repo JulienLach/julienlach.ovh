@@ -7,7 +7,7 @@
 }
 
 :root {
-    --bg: #1f2630;
+    --bg: #1c232c;
     --fg: #d4d8dd;
     --dim: #9aa1ab;
     --accent: #00b4d8;
@@ -58,7 +58,7 @@ body {
     background:
         repeating-linear-gradient(rgba(255, 255, 255, 0.012) 0px, transparent 1px, transparent 5px),
         radial-gradient(ellipse 80% 50% at 50% 0%, color-mix(in srgb, var(--accent) 6%, transparent), transparent 70%),
-        linear-gradient(180deg, #232b36, #1a2029),
+        linear-gradient(180deg, #202832, #171d25),
         var(--bg);
     color: var(--fg);
     margin: 0;
