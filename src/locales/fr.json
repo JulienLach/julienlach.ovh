@@ -56,9 +56,24 @@
         "customerPortal": "Portail client",
         "obsidianPlugin": "Plugin Obsidian",
         "personalFinance": "Finances perso",
-        "typescript": "TypeScript"
+        "typescript": "TypeScript",
+        "aiAgent": "Agent IA",
+        "observability": "Observabilité",
+        "selfHosted": "Auto-hébergé"
     },
     "projects": {
+        "homelab-ops-agent": {
+            "description": "Agent IA auto-hébergé qui supervise mon serveur Debian : il répond en langage naturel sur les ressources, les services et les conteneurs en appelant des outils en lecture seule. Le serveur héberge aussi Orca ADE, mon serveur de développement agentique, d'où je pilote mes agents de code (Claude Code, OpenCode) depuis mes postes ou mon téléphone, et Hermes, un agent généraliste que j'utilise sur Telegram et qui interroge le serveur via les outils de l'Ops Agent exposés en MCP. 6 services sous Docker Compose, LLM local sur CPU (Ollama), CI GitHub Actions et suivi d'erreurs auto-hébergé (GlitchTip).",
+            "screenshots": {
+                "architecture": "Schéma d'architecture de Homelab Ops Agent : sur le mini-PC Debian, la stack Docker Compose (nginx, agent IA Node/Express, Ollama, filtre API Docker en lecture seule, GlitchTip), le serveur Orca ADE et Hermes, relié à Telegram et aux outils MCP de l'agent",
+                "dashboard": "Tableau de bord Homelab Ops Agent : CPU, mémoire, disque et uptime avec mini-courbes, services de l'hôte, conteneurs Docker avec leurs logs, et l'agent local qui résume les logs d'Ollama après avoir appelé l'outil get_container_logs",
+                "glitchtip": "GlitchTip auto-hébergé : erreurs du frontend et du backend de Homelab Ops Agent regroupées par issue, avec leur tendance et leur nombre d'occurrences",
+                "telegramModel": "Conversation Telegram avec Hermes sur téléphone : à la question de changer le modèle Ollama, l'agent décrit la configuration actuelle (modèle qwen3.5:4b, conteneur, ressources libres) avant de proposer la marche à suivre",
+                "telegramRestart": "Suite de la conversation Telegram : Hermes explique qu'il ne peut pas redémarrer le conteneur, car le proxy Docker est en lecture seule par conception, et propose deux options en laissant la décision à l'utilisateur",
+                "orcaSessions": "Orca Mobile connecté au serveur Orca ADE : liste des espaces de travail et des agents de code en cours (Claude Code, OpenCode) sur les différentes machines",
+                "orcaChat": "Session d'agent de code dans Orca Mobile : réponse d'OpenCode qui propose d'étendre les outils du serveur MCP Axelor, pilotée depuis le téléphone"
+            }
+        },
         "axelor-mcp": {
             "description": "Serveur MCP local pour interroger Axelor depuis Claude Desktop / Claude code CLI : partenaires, commandes, factures, feuilles de temps et générer des dashboards de suivis complets.",
             "screenshots": {

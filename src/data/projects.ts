@@ -23,6 +23,14 @@ import ficheqs1Img from "../assets/images/ficheqs1.webp";
 import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
 import ficheqs4Img from "../assets/images/ficheqs4.webp";
+import homelabOpsDashboardImg from "../assets/images/homelab_ops_dashboard.webp";
+import homelabOpsArchitectureEnImg from "../assets/images/homelab_ops_architecture_en.webp";
+import homelabOpsArchitectureFrImg from "../assets/images/homelab_ops_architecture_fr.webp";
+import homelabOpsGlitchtipImg from "../assets/images/homelab_ops_glitchtip.webp";
+import homelabOpsOrcaChatImg from "../assets/images/homelab_ops_orca_chat.webp";
+import homelabOpsOrcaSessionsImg from "../assets/images/homelab_ops_orca_sessions.webp";
+import homelabOpsTelegramModelImg from "../assets/images/homelab_ops_telegram_model.webp";
+import homelabOpsTelegramRestartImg from "../assets/images/homelab_ops_telegram_restart.webp";
 import obsidianBudgetDashboardDarkImg from "../assets/images/obsidian_budget_dashboard_dark.webp";
 import obsidianBudgetExpenseBreakdownImg from "../assets/images/obsidian_budget_expense_breakdown.webp";
 import obsidianBudgetInvestmentsImg from "../assets/images/obsidian_budget_investments.webp";
@@ -51,6 +59,67 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+    {
+        id: "homelab-ops-agent",
+        name: "Homelab Ops Agent",
+        statuses: ["wip", "opensource"],
+        tags: ["aiAgent", "mcpServer", "docker", "observability", "selfHosted"],
+        link: { href: "https://github.com/JulienLach/homelab-ops-agent", label: "github" },
+        screenshotRows: [
+            {
+                variant: "desktop",
+                screenshots: [
+                    {
+                        src: homelabOpsDashboardImg,
+                        altKey: "dashboard",
+                        width: 2400,
+                        height: 1500,
+                    },
+                    {
+                        src: homelabOpsGlitchtipImg,
+                        altKey: "glitchtip",
+                        width: 2400,
+                        height: 1081,
+                    },
+                    {
+                        src: { fr: homelabOpsArchitectureFrImg, en: homelabOpsArchitectureEnImg },
+                        altKey: "architecture",
+                        width: 2400,
+                        height: 1350,
+                    },
+                ],
+            },
+            {
+                variant: "mobile",
+                screenshots: [
+                    {
+                        src: homelabOpsTelegramModelImg,
+                        altKey: "telegramModel",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: homelabOpsTelegramRestartImg,
+                        altKey: "telegramRestart",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: homelabOpsOrcaSessionsImg,
+                        altKey: "orcaSessions",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: homelabOpsOrcaChatImg,
+                        altKey: "orcaChat",
+                        width: 700,
+                        height: 1379,
+                    },
+                ],
+            },
+        ],
+    },
     {
         id: "axelor-mcp",
         name: "Axelor MCP",

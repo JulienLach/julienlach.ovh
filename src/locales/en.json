@@ -56,9 +56,24 @@
         "customerPortal": "Customer portal",
         "obsidianPlugin": "Obsidian plugin",
         "personalFinance": "Personal finance",
-        "typescript": "TypeScript"
+        "typescript": "TypeScript",
+        "aiAgent": "AI agent",
+        "observability": "Observability",
+        "selfHosted": "Self-hosted"
     },
     "projects": {
+        "homelab-ops-agent": {
+            "description": "Self-hosted AI agent that monitors my Debian server: it answers natural-language questions about resources, services and containers by calling read-only tools. The server also hosts Orca ADE, my agentic development server, from which I drive my coding agents (Claude Code, OpenCode) from any of my machines or my phone, and Hermes, a general-purpose agent I use on Telegram that queries the server through the Ops Agent's tools exposed over MCP. 6 services on Docker Compose, local CPU-only LLM (Ollama), GitHub Actions CI and self-hosted error tracking (GlitchTip).",
+            "screenshots": {
+                "architecture": "Homelab Ops Agent architecture diagram: on the Debian mini PC, the Docker Compose stack (nginx, Node/Express AI agent, Ollama, read-only Docker API filter, GlitchTip), the Orca ADE server and Hermes, connected to Telegram and to the agent's MCP tools",
+                "dashboard": "Homelab Ops Agent dashboard: CPU, memory, disk and uptime with sparklines, host services, Docker containers with their logs, and the local agent summarising Ollama's logs after calling the get_container_logs tool",
+                "glitchtip": "Self-hosted GlitchTip: Homelab Ops Agent frontend and backend errors grouped by issue, with their trend and event count",
+                "telegramModel": "Telegram conversation with Hermes on a phone: asked to change the Ollama model, the agent first describes the current setup (qwen3.5:4b model, container, free resources) before suggesting the steps",
+                "telegramRestart": "Rest of the Telegram conversation: Hermes explains it cannot restart the container because the Docker proxy is read-only by design, and offers two options while leaving the decision to the user",
+                "orcaSessions": "Orca Mobile connected to the Orca ADE server: list of workspaces and running coding agents (Claude Code, OpenCode) across machines",
+                "orcaChat": "Coding agent session in Orca Mobile: OpenCode suggesting new tools for the Axelor MCP server, driven from the phone"
+            }
+        },
         "axelor-mcp": {
             "description": "Local MCP server that connects Claude Desktop and Claude Code CLI to the Axelor ERP: query partners, sales orders, invoices and timesheets, and generate full reporting dashboards.",
             "screenshots": {
