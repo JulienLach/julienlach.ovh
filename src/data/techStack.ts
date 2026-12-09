@@ -1,6 +1,6 @@
 export const TECH_STACK = [
     { name: "TypeScript", href: "https://www.typescriptlang.org" },
-    { name: "NodeJS", href: "https://nodejs.org" },
+    { name: "Node.js", href: "https://nodejs.org" },
     { name: "Express.js", href: "https://expressjs.com" },
     { name: "React", href: "https://react.dev" },
     { name: "Vite", href: "https://vite.dev" },
