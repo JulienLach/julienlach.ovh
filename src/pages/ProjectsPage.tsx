@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import GithubActivity from "../components/GithubActivity";
 import LanguageSwitch from "../components/LanguageSwitch";
-import Lightbox from "../components/Lightbox";
+import Lightbox, { type LightboxImage } from "../components/Lightbox";
 import ProjectCard from "../components/ProjectCard";
 import avatarImg from "../assets/images/avatar.webp";
 import { projects } from "../data/projects";
@@ -13,7 +13,7 @@ export default function ProjectsPage() {
     const { t } = useTranslation();
     useDocumentHead(t("meta.title"), t("meta.description"));
 
-    const [lightboxImage, setLightboxImage] = useState<{ src: string; alt: string } | null>(null);
+    const [lightboxImage, setLightboxImage] = useState<LightboxImage | null>(null);
 
     return (
         <>

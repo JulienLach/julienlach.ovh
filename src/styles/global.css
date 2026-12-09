@@ -499,6 +499,9 @@ img {
 #lightbox.visible img {
     transform: scale(1);
 }
+#lightbox img.lightbox-desktop {
+    border-radius: 8px;
+}
 
 /* Header */
 .header {

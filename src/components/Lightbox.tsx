@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
+import type { ScreenshotRow } from '../data/projects';
 
-type LightboxImage = { src: string; alt: string };
+export type LightboxImage = { src: string; alt: string; variant: ScreenshotRow['variant'] };
 
 type Props = {
 	image: LightboxImage | null;
@@ -36,7 +37,7 @@ export default function Lightbox({ image, onClose }: Props) {
 
 	return (
 		<div id="lightbox" className={`open${visible ? ' visible' : ''}`} onClick={close}>
-			<img id="lightbox-img" src={image.src} alt={image.alt} />
+			<img id="lightbox-img" className={`lightbox-${image.variant}`} src={image.src} alt={image.alt} />
 		</div>
 	);
 }

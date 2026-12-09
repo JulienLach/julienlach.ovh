@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
 import type { Project, ScreenshotSrc } from '../data/projects';
 import type { Language } from '../i18n';
+import type { LightboxImage } from './Lightbox';
 
 const SCREENSHOT_CLASS = {
 	desktop: 'project-screenshot-desktop',
@@ -15,7 +16,7 @@ function resolveSrc(src: ScreenshotSrc, language: Language): string {
 
 type Props = {
 	project: Project;
-	onOpenLightbox: (image: { src: string; alt: string }) => void;
+	onOpenLightbox: (image: LightboxImage) => void;
 };
 
 export default function ProjectCard({ project, onOpenLightbox }: Props) {
@@ -35,7 +36,7 @@ export default function ProjectCard({ project, onOpenLightbox }: Props) {
 							<div
 								className="screenshot-wrap"
 								key={shot.altKey}
-								onClick={() => onOpenLightbox({ src, alt })}
+								onClick={() => onOpenLightbox({ src, alt, variant: row.variant })}
 							>
 								<img
 									src={src}
