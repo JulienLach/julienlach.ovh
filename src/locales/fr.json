@@ -58,7 +58,7 @@
         "personalFinance": "Finances perso",
         "typescript": "TypeScript",
         "aiAgent": "Agent IA",
-        "observability": "Observabilité",
+        "localLlm": "LLM local",
         "selfHosted": "Auto-hébergé"
     },
     "projects": {

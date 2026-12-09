@@ -63,7 +63,7 @@ export const projects: Project[] = [
         id: "homelab-ops-agent",
         name: "Homelab Ops Agent",
         statuses: ["wip", "opensource"],
-        tags: ["aiAgent", "mcpServer", "docker", "observability", "selfHosted"],
+        tags: ["aiAgent", "mcpServer", "localLlm", "selfHosted"],
         link: { href: "https://github.com/JulienLach/homelab-ops-agent", label: "github" },
         screenshotRows: [
             {
