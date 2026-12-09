@@ -12,7 +12,7 @@
     },
     "intro": {
         "p1": "Développeur / DevOps, j'accompagne les équipes et les entreprises dans l'évolution de leurs process : je conçois, développe et déploie des outils sur mesure qui répondent à de vrais besoins métier.",
-        "p2": "Mes derniers projets : plateformes SaaS, intégrations ERP, PWA mobiles, serveur d'agents IA auto-hébergé. Je les rends souvent accessibles aux assistants IA via un serveur MCP."
+        "p2": "Mes derniers projets : plateformes SaaS, intégrations ERP, PWA mobiles, serveur d'agents IA auto-hébergé. Je connecte mes applications en production à des assistants IA via un serveur MCP."
     },
     "sections": {
         "technologies": "Technologies",

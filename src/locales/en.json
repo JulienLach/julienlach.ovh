@@ -12,7 +12,7 @@
     },
     "intro": {
         "p1": "I'm a developer / DevOps engineer. I help teams and companies streamline their workflows by designing, building and shipping custom tools that solve real business problems.",
-        "p2": "Recent work: SaaS platforms, ERP integrations, mobile PWAs, self-hosted AI agent server. I often make them accessible to AI assistants through an MCP server."
+        "p2": "Recent work: SaaS platforms, ERP integrations, mobile PWAs, self-hosted AI agent server. I connect my production apps to AI assistants through an MCP server."
     },
     "sections": {
         "technologies": "Technologies",
