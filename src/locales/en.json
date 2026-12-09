@@ -11,7 +11,7 @@
         "stack": "Web apps, workflow automation and AI integrations for businesses."
     },
     "intro": {
-        "p1": "I'm a software developer based in France. I help teams and companies streamline their workflows by designing, building and shipping custom tools that solve real business problems.",
+        "p1": "I'm a developer / DevOps engineer based in France. I help teams and companies streamline their workflows by designing, building and shipping custom tools that solve real business problems.",
         "p2": "Recent work includes SaaS platforms, ERP integrations and mobile PWAs. I often ship them with an MCP server, so they can also be driven through natural language."
     },
     "sections": {
