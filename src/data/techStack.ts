@@ -20,6 +20,7 @@ export const TECH_STACK = [
     { name: "Ansible", href: "https://docs.ansible.com" },
     { name: "Git", href: "https://git-scm.com" },
     { name: "MCP", href: "https://modelcontextprotocol.io" },
+    { name: "OAuth", href: "https://oauth.net" },
     { name: "Ollama", href: "https://ollama.com" },
     { name: "CI/CD", href: "https://en.wikipedia.org/wiki/CI/CD" },
     { name: "GitHub Actions", href: "https://github.com/features/actions" },
