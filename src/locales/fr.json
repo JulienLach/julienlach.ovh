@@ -75,7 +75,7 @@
             }
         },
         "axelor-mcp": {
-            "description": "Serveur MCP local pour interroger Axelor depuis Claude Desktop / Claude code CLI : partenaires, commandes, factures, feuilles de temps et générer des dashboards de suivis complets.",
+            "description": "Serveur MCP qui connecte l'ERP Axelor à Claude : les équipes consultent, analysent et saisissent leurs données en langage naturel, sans passer par l'interface ni par des exports. Une trentaine d'outils couvrent les ventes, la facturation, le CRM, les projets, les temps passés et les RH : Claude retrouve une facture impayée, crée un devis ou une opportunité après confirmation, suit le pipeline commercial et génère des dashboards de pilotage prêts à être partagés.",
             "screenshots": {
                 "architecture": "Schéma d'architecture du serveur Axelor MCP : Claude Desktop lance le processus Node.js, qui appelle l'un des 33 outils validés par Zod via JSON-RPC sur stdio, lesquels interrogent l'API REST d'Axelor",
                 "activitySankey": "Diagramme sankey généré par Claude via l'outil render_diagram : activité de la semaine répartie entre commandes confirmées et devis en attente, puis par client (données anonymisées)",
