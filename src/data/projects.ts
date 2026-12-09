@@ -27,14 +27,18 @@ import obsidianBudgetDashboardDarkImg from "../assets/images/obsidian_budget_das
 import obsidianBudgetExpenseBreakdownImg from "../assets/images/obsidian_budget_expense_breakdown.webp";
 import obsidianBudgetInvestmentsImg from "../assets/images/obsidian_budget_investments.webp";
 import obsidianBudgetSourceSplitImg from "../assets/images/obsidian_budget_source_split.webp";
+import type { Language } from "../i18n";
 
 // Les libellés affichés vivent dans src/locales/*.json (clés status.*, tags.*, link.*, projects.<id>.*).
 export type ProjectStatus = "live" | "wip" | "opensource";
 
+// Une image commune à toutes les langues, ou une image par langue (ex : schéma avec du texte traduit).
+export type ScreenshotSrc = string | Record<Language, string>;
+
 export type ScreenshotRow = {
     variant: "desktop" | "tablet" | "mobile";
     // altKey → projects.<id>.screenshots.<altKey>
-    screenshots: { src: string; altKey: string; width: number; height: number }[];
+    screenshots: { src: ScreenshotSrc; altKey: string; width: number; height: number }[];
 };
 
 export type Project = {

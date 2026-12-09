@@ -1,12 +1,17 @@
 import { useTranslation } from 'react-i18next';
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
-import type { Project } from '../data/projects';
+import type { Project, ScreenshotSrc } from '../data/projects';
+import type { Language } from '../i18n';
 
 const SCREENSHOT_CLASS = {
 	desktop: 'project-screenshot-desktop',
 	tablet: 'project-screenshot-tablet',
 	mobile: 'project-screenshot-mobile',
 } as const;
+
+function resolveSrc(src: ScreenshotSrc, language: Language): string {
+	return typeof src === 'string' ? src : src[language];
+}
 
 type Props = {
 	project: Project;
@@ -15,7 +20,8 @@ type Props = {
 
 export default function ProjectCard({ project, onOpenLightbox }: Props) {
 	const { ref, visible } = useRevealOnScroll<HTMLLIElement>();
-	const { t } = useTranslation();
+	const { t, i18n } = useTranslation();
+	const language = (i18n.resolvedLanguage ?? 'fr') as Language;
 	const projectKey = `projects.${project.id}`;
 
 	return (
@@ -24,14 +30,15 @@ export default function ProjectCard({ project, onOpenLightbox }: Props) {
 				<div className="project-screenshots-row" key={rowIndex}>
 					{row.screenshots.map((shot) => {
 						const alt = t(`${projectKey}.screenshots.${shot.altKey}`);
+						const src = resolveSrc(shot.src, language);
 						return (
 							<div
 								className="screenshot-wrap"
-								key={shot.src}
-								onClick={() => onOpenLightbox({ src: shot.src, alt })}
+								key={shot.altKey}
+								onClick={() => onOpenLightbox({ src, alt })}
 							>
 								<img
-									src={shot.src}
+									src={src}
 									alt={alt}
 									width={shot.width}
 									height={shot.height}
