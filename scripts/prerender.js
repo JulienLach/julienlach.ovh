@@ -17,5 +17,17 @@ if (!template.includes(EMPTY_ROOT)) {
 const html = template.replace(EMPTY_ROOT, () => `<div id="root">${render('/')}</div>`);
 await writeFile(new URL('index.html', DIST), html);
 
+// <lastmod> = date du build, donc du déploiement : la seule information du sitemap encore utilisée par Google.
+const today = new Date().toISOString().slice(0, 10);
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://julienlach.ovh/</loc>
+        <lastmod>${today}</lastmod>
+    </url>
+</urlset>
+`;
+await writeFile(new URL('sitemap.xml', DIST), sitemap);
+
 await rm(SSR_DIST, { recursive: true, force: true });
-console.log('Prérendu : index.html écrit dans dist/');
+console.log('Prérendu : index.html et sitemap.xml écrits dans dist/');
