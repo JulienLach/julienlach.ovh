@@ -1,5 +1,6 @@
 # build output
 dist/
+dist-ssr/
 
 # playwright MCP test artifacts
 .playwright-mcp/
