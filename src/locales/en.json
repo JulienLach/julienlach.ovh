@@ -33,6 +33,7 @@
     "status": {
         "live": "Live",
         "wip": "Side project",
+        "progress": "Work in progress",
         "opensource": "Open source"
     },
     "link": {
@@ -59,9 +60,22 @@
         "typescript": "TypeScript",
         "aiAgent": "AI agent",
         "localLlm": "Local LLM",
-        "selfHosted": "Self-hosted"
+        "selfHosted": "Self-hosted",
+        "multiTenant": "Multi-tenant"
     },
     "projects": {
+        "guardius": {
+            "description": "HSE reporting SaaS for small and mid-sized companies in construction, manufacturing and logistics. Workers report near misses and hazardous situations in under a minute via a QR code, with no account; HSE officers investigate, define corrective actions and follow them through to closure.",
+            "screenshots": {
+                "home": "Guardius home page presenting HSE reporting for field teams, with a preview of the dashboard and the mobile reporting form",
+                "dashboard": "Guardius administrator dashboard: personal activity (open reports, reports to take on, overdue actions, CPAM declarations), overview with closure rate and time, recent reports, upcoming deadlines and breakdown by event type, criticality and site",
+                "report": "A closed report in Guardius: anonymous near miss on the Chantier Rouen site, step tracker through to closure, description, criticality assessment (probability and severity), cause and risk factor, assigned HSE officer and confirmed corrective action",
+                "mobileLogin": "Guardius sign-in screen on iPhone, for HSE officers and administrators: email, password, forgotten password and account creation",
+                "mobileSites": "A company's site directory on iPhone: workers search for the construction site or warehouse they are on to file a report, with no account",
+                "mobileForm": "Reporting form on iPhone for the Chantier Rouen site: “Hazardous situation” event type selected and a description of a detached guardrail",
+                "mobileConfirm": "Confirmation screen on iPhone after sending: the report has been passed on to the HSE officer, with buttons to file a new one or go back to the sites"
+            }
+        },
         "homelab-ops-agent": {
             "description": "Self-hosted AI agent that monitors my Debian server: it answers natural-language questions about resources, services and containers by calling read-only tools. The server also hosts Orca ADE, my agentic development server, from which I drive my coding agents (Claude Code, OpenCode) from any of my machines or my phone, and Hermes, a general-purpose agent I use on Telegram that queries the server through the Ops Agent's tools exposed over MCP. 6 services on Docker Compose, local CPU-only LLM (Ollama), GitHub Actions CI and self-hosted error tracking (GlitchTip).",
             "screenshots": {

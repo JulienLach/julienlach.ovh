@@ -424,6 +424,10 @@ img {
     color: var(--accent);
     border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
 }
+.project-status.progress {
+    color: #ff8c1a;
+    border: 1px solid #ff8c1a5b;
+}
 .project-status.opensource {
     color: #be9fff;
     border: 1px solid #be9fff5b;

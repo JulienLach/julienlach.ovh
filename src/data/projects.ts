@@ -23,6 +23,13 @@ import ficheqs1Img from "../assets/images/ficheqs1.webp";
 import ficheqs2Img from "../assets/images/ficheqs2.webp";
 import ficheqs3Img from "../assets/images/ficheqs3.webp";
 import ficheqs4Img from "../assets/images/ficheqs4.webp";
+import guardius1Img from "../assets/images/guardius_1.webp";
+import guardiusDashboardImg from "../assets/images/guardius_dashboard.webp";
+import guardiusMobileConfirmImg from "../assets/images/guardius_mobile_confirm.webp";
+import guardiusMobileFormImg from "../assets/images/guardius_mobile_form.webp";
+import guardiusMobileLoginImg from "../assets/images/guardius_mobile_login.webp";
+import guardiusMobileSitesImg from "../assets/images/guardius_mobile_sites.webp";
+import guardiusReportImg from "../assets/images/guardius_report.webp";
 import homelabOpsDashboardImg from "../assets/images/homelab_ops_dashboard.webp";
 import homelabOpsArchitectureEnImg from "../assets/images/homelab_ops_architecture_en.webp";
 import homelabOpsArchitectureFrImg from "../assets/images/homelab_ops_architecture_fr.webp";
@@ -38,7 +45,7 @@ import obsidianBudgetSourceSplitImg from "../assets/images/obsidian_budget_sourc
 import type { Language } from "../i18n";
 
 // Les libellés affichés vivent dans src/locales/*.json (clés status.*, tags.*, link.*, projects.<id>.*).
-export type ProjectStatus = "live" | "wip" | "opensource";
+export type ProjectStatus = "live" | "wip" | "progress" | "opensource";
 
 // Une image commune à toutes les langues, ou une image par langue (ex : schéma avec du texte traduit).
 export type ScreenshotSrc = string | Record<Language, string>;
@@ -113,6 +120,66 @@ export const projects: Project[] = [
                     {
                         src: homelabOpsOrcaChatImg,
                         altKey: "orcaChat",
+                        width: 700,
+                        height: 1379,
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: "guardius",
+        name: "Guardius",
+        statuses: ["progress"],
+        tags: ["saas", "multiTenant", "pwa", "mcpServer"],
+        screenshotRows: [
+            {
+                variant: "desktop",
+                screenshots: [
+                    {
+                        src: guardius1Img,
+                        altKey: "home",
+                        width: 2400,
+                        height: 1350,
+                    },
+                    {
+                        src: guardiusDashboardImg,
+                        altKey: "dashboard",
+                        width: 2528,
+                        height: 1300,
+                    },
+                    {
+                        src: guardiusReportImg,
+                        altKey: "report",
+                        width: 2523,
+                        height: 1304,
+                    },
+                ],
+            },
+            {
+                variant: "mobile",
+                screenshots: [
+                    {
+                        src: guardiusMobileLoginImg,
+                        altKey: "mobileLogin",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: guardiusMobileSitesImg,
+                        altKey: "mobileSites",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: guardiusMobileFormImg,
+                        altKey: "mobileForm",
+                        width: 700,
+                        height: 1379,
+                    },
+                    {
+                        src: guardiusMobileConfirmImg,
+                        altKey: "mobileConfirm",
                         width: 700,
                         height: 1379,
                     },

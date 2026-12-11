@@ -33,6 +33,7 @@
     "status": {
         "live": "Live",
         "wip": "Side project",
+        "progress": "Work in progress",
         "opensource": "Open source"
     },
     "link": {
@@ -59,9 +60,22 @@
         "typescript": "TypeScript",
         "aiAgent": "Agent IA",
         "localLlm": "LLM local",
-        "selfHosted": "Auto-hébergé"
+        "selfHosted": "Auto-hébergé",
+        "multiTenant": "Multi-tenant"
     },
     "projects": {
+        "guardius": {
+            "description": "SaaS de signalement HSE pour les TPE/PME du BTP, de l'industrie et de la logistique. Les salariés signalent presque-accidents et situations dangereuses en moins d'une minute via un QR code, sans compte ; les référents HSE instruisent, définissent les actions correctives et suivent jusqu'à la clôture.",
+            "screenshots": {
+                "home": "Page d'accueil de Guardius présentant le signalement HSE pour les équipes terrain, avec un aperçu du tableau de bord et du formulaire de signalement mobile",
+                "dashboard": "Tableau de bord de Guardius côté administrateur : activité personnelle (signalements en cours, à prendre en charge, actions en retard, déclarations CPAM), vue d'ensemble avec taux et délai de clôture, signalements récents, prochaines échéances et répartition par type d'événement, criticité et site",
+                "report": "Fiche d'un signalement clôturé dans Guardius : presque-accident anonyme sur le Chantier Rouen, suivi des étapes jusqu'à la clôture, description, évaluation de la criticité (probabilité et gravité), cause et facteur de risque, référent assigné et action corrective confirmée",
+                "mobileLogin": "Écran de connexion de Guardius sur iPhone, réservé aux référents HSE et administrateurs : email, mot de passe, mot de passe oublié et création de compte",
+                "mobileSites": "Annuaire des sites d'une entreprise sur iPhone : le salarié recherche le chantier ou l'entrepôt où il se trouve pour faire son signalement, sans compte",
+                "mobileForm": "Formulaire de signalement sur iPhone pour le site Chantier Rouen : type d'événement « Situation dangereuse » sélectionné et description d'un garde-corps détaché",
+                "mobileConfirm": "Écran de confirmation sur iPhone après l'envoi : le signalement a bien été transmis au référent HSE, avec les boutons pour en faire un nouveau ou revenir aux sites"
+            }
+        },
         "homelab-ops-agent": {
             "description": "Agent IA auto-hébergé qui supervise mon serveur Debian : il répond en langage naturel sur les ressources, les services et les conteneurs en appelant des outils en lecture seule. Le serveur héberge aussi Orca ADE, mon serveur de développement agentique, d'où je pilote mes agents de code (Claude Code, OpenCode) depuis mes postes ou mon téléphone, et Hermes, un agent généraliste que j'utilise sur Telegram et qui interroge le serveur via les outils de l'Ops Agent exposés en MCP. 6 services sous Docker Compose, LLM local sur CPU (Ollama), CI GitHub Actions et suivi d'erreurs auto-hébergé (GlitchTip).",
             "screenshots": {
