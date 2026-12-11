@@ -16,7 +16,8 @@ export function useDocumentHead(title: string, description: string, noIndex = fa
 		setMeta('meta[name="twitter:description"]', 'content', description);
 		setMeta('meta[name="robots"]', 'content', noIndex ? 'noindex, nofollow' : 'index, follow');
 
-		const url = window.location.href;
+		// Sans paramètres ni ancre : un lien partagé (?utm_source=...) doit pointer vers la même URL canonique.
+		const url = window.location.origin + window.location.pathname;
 		setMeta('meta[property="og:url"]', 'content', url);
 		setMeta('link[rel="canonical"]', 'href', url);
 	}, [title, description, noIndex]);
