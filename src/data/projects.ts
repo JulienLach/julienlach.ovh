@@ -357,7 +357,7 @@ export const projects: Project[] = [
         id: "et2i",
         name: "ET2i",
         statuses: ["live"],
-        tags: ["web", "erpIntegration", "customerPortal"],
+        tags: ["erpIntegration", "customerPortal"],
         link: { href: "https://et2i.net/", label: "view" },
         screenshotRows: [
             {

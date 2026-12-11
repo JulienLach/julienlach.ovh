@@ -52,7 +52,6 @@
         "postgresql": "PostgreSQL",
         "pwa": "PWA",
         "docker": "Docker",
-        "web": "Web",
         "erpIntegration": "Intégration ERP",
         "customerPortal": "Portail client",
         "obsidianPlugin": "Plugin Obsidian",
