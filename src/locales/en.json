@@ -64,7 +64,7 @@
     },
     "projects": {
         "guardius": {
-            "description": "HSE reporting SaaS for small and mid-sized companies in construction, manufacturing and logistics. Workers report near misses and hazardous situations in under a minute via a QR code, with no account; HSE officers investigate, define corrective actions and follow them through to closure.",
+            "description": "HSE reporting SaaS for small and mid-sized companies in construction, manufacturing and logistics. Workers report near misses and hazardous situations in under a minute via a QR code, with no account. HSE officers assess criticality, identify the cause and follow corrective actions through to closure, with reminders when they run late. A dashboard and periodic summaries, exportable as PDF, give an overview by site, and an MCP server lets teams query reports and create corrective actions from an AI agent.",
             "screenshots": {
                 "home": "Guardius home page presenting HSE reporting for field teams, with a preview of the dashboard and the mobile reporting form",
                 "dashboard": "Guardius administrator dashboard: personal activity (open reports, reports to take on, overdue actions, CPAM declarations), overview with closure rate and time, recent reports, upcoming deadlines and breakdown by event type, criticality and site",

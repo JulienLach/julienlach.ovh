@@ -64,7 +64,7 @@
     },
     "projects": {
         "guardius": {
-            "description": "SaaS de signalement HSE pour les TPE/PME du BTP, de l'industrie et de la logistique. Les salariés signalent presque-accidents et situations dangereuses en moins d'une minute via un QR code, sans compte ; les référents HSE instruisent, définissent les actions correctives et suivent jusqu'à la clôture.",
+            "description": "SaaS de signalement HSE pour les TPE/PME du BTP, de l'industrie et de la logistique. Les salariés signalent presque-accidents et situations dangereuses en moins d'une minute via un QR code, sans compte. Les référents HSE évaluent la criticité, identifient la cause et suivent les actions correctives jusqu'à la clôture, avec des relances en cas de retard. Un tableau de bord et des bilans périodiques exportables en PDF donnent une vue d'ensemble par site, et un serveur MCP permet d'interroger les signalements et de créer des actions correctives depuis un agent IA.",
             "screenshots": {
                 "home": "Page d'accueil de Guardius présentant le signalement HSE pour les équipes terrain, avec un aperçu du tableau de bord et du formulaire de signalement mobile",
                 "dashboard": "Tableau de bord de Guardius côté administrateur : activité personnelle (signalements en cours, à prendre en charge, actions en retard, déclarations CPAM), vue d'ensemble avec taux et délai de clôture, signalements récents, prochaines échéances et répartition par type d'événement, criticité et site",
