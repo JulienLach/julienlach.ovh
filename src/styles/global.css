@@ -77,7 +77,7 @@ body {
 }
 
 main {
-    max-width: 680px;
+    max-width: 720px;
     margin: 0 auto;
     padding: 0.5rem 1.5rem 4rem;
 }
@@ -174,9 +174,9 @@ img {
     gap: 0.6rem;
     flex-wrap: wrap;
 }
-/* Mobile : le nom et le switch de langue restent sur la 1re ligne, le titre passe en dessous
-   (sinon "Software Developer", plus long que "Développeur", repousse le switch à la ligne) */
-@media (max-width: 600px) {
+/* Sur les largeurs étroites, le nom et le switch de langue restent sur la 1re ligne,
+   tandis que le titre passe en dessous pour éviter que la version anglaise ne pousse le switch. */
+@media (max-width: 760px) {
     .title-row {
         row-gap: 0.2rem;
     }
