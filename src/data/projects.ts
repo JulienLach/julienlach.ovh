@@ -130,8 +130,8 @@ export const projects: Project[] = [
     {
         id: "guardius",
         name: "Guardius",
-        statuses: ["progress"],
-        tags: ["saas", "multiTenant", "pwa", "mcpServer"],
+        statuses: ["progress", "wip"],
+        tags: ["saas", "hseReporting", "qrCode", "pwa", "mcpServer"],
         screenshotRows: [
             {
                 variant: "desktop",

@@ -60,7 +60,9 @@
         "aiAgent": "AI agent",
         "localLlm": "Local LLM",
         "selfHosted": "Self-hosted",
-        "multiTenant": "Multi-tenant"
+        "multiTenant": "Multi-tenant",
+        "qrCode": "QR Code",
+        "hseReporting": "Safety Reporting"
     },
     "projects": {
         "guardius": {
